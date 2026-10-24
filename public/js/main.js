@@ -1,4 +1,4 @@
-/* HeliosApp · interfaz (sin framework). Usa HeliosLogic (logic.js) y HeliosSeed (data/seed.js). */
+/* HeliosApp · interfaz (sin framework). Usa HeliosLogic (js/logic.js) y HeliosSeed (js/seed.js). */
 (function () {
   'use strict';
 

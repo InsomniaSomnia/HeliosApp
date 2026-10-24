@@ -2,8 +2,8 @@
 // Pruebas: node --test
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const L = require('./logic.js');
-const { crearSemilla } = require('./data/seed.js');
+const L = require('./public/js/logic.js');
+const { crearSemilla } = require('./public/js/seed.js');
 
 const ctx = (extra) => ({
   ahora: '2026-10-24T10:00:00-05:00',

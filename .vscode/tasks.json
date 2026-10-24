@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "tasks": [
-    { "label": "Iniciar servidor", "type": "shell", "command": "node server.js", "isBackground": true, "problemMatcher": [] },
+    { "label": "Iniciar servidor", "type": "shell", "command": "node servidor/servidor.js", "isBackground": true, "problemMatcher": [] },
     { "label": "Pruebas", "type": "shell", "command": "node --test", "group": { "kind": "test", "isDefault": true }, "problemMatcher": [] }
   ]
 }

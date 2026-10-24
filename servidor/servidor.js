@@ -1,8 +1,10 @@
 'use strict';
 /*
  * HeliosApp · servidor sin dependencias (solo módulos nativos de Node).
- *   node server.js            → http://0.0.0.0:3000
- *   node server.js --reiniciar → vuelve a los datos de muestra y arranca
+ *   node servidor/servidor.js             → http://0.0.0.0:3000
+ *   node servidor/servidor.js --reiniciar → vuelve a los datos de muestra y arranca
+ * Solo para uso local o en red: en Vercel la carpeta public/ se sirve como sitio estático
+ * y la app pasa sola a modo demostración (localStorage) porque /api no existe.
  * GET  /api/db       → todo el JSON (ETag por versión; 304 si no cambió)
  * POST /api/accion   → { tipo, payload } aplicado en cola y guardado con escritura atómica
  */
@@ -11,11 +13,12 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const os = require('os');
-const L = require('./logic.js');
-const { crearSemilla } = require('./data/seed.js');
+const L = require('../public/js/logic.js');
+const { crearSemilla } = require('../public/js/seed.js');
 
-const RAIZ = __dirname;
-const DB_PATH = path.join(RAIZ, 'data', 'db.json');
+// Solo se sirve public/: data/ y servidor/ no quedan expuestos como archivos estáticos.
+const RAIZ = path.join(__dirname, '..', 'public');
+const DB_PATH = path.join(__dirname, '..', 'data', 'db.json');
 const PUERTO = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
 const MAX_BODY = 4 * 1024 * 1024;
@@ -158,5 +161,5 @@ servidor.listen(PUERTO, HOST, () => {
   console.log('HeliosApp lista · Datos de demostración');
   console.log('  En este equipo:  http://localhost:' + PUERTO);
   for (const ip of ips) console.log('  Otros celulares: http://' + ip + ':' + PUERTO);
-  console.log('  Reiniciar datos: node server.js --reiniciar  (o el botón en el panel Admin)');
+  console.log('  Reiniciar datos: npm run reiniciar  (o el botón en el panel Admin)');
 });

@@ -1,6 +1,6 @@
 /*
  * HeliosApp · datos de muestra (Datos de demostración).
- * Empresas ficticias; sin datos personales. Usado por server.js y por el modo sin servidor.
+ * Empresas ficticias; sin datos personales. Usado por servidor/servidor.js y por el modo sin servidor.
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
