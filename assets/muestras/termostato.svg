@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEE9DD"/>
+      <stop offset="1" stop-color="#DCD5C5"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFBF8"/>
+      <stop offset="1" stop-color="#E4E2DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect x="0" y="540" width="800" height="60" fill="#CFC7B4"/>
+  <rect x="90" y="50" width="620" height="160" rx="26" fill="url(#ac)" stroke="#CFCBBF" stroke-width="4"/>
+  <path d="M130 170 H670" stroke="#C9C5B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M140 188 H660" stroke="#D3CFC3" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="640" cy="100" r="8" fill="#3FBF7F"/>
+  <rect x="560" y="88" width="60" height="22" rx="6" fill="#2C3A33"/>
+  <text x="590" y="105" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#8FDDB9" text-anchor="middle">25</text>
+  <path d="M200 236 C230 260 260 260 290 236 M370 240 C400 264 430 264 460 240 M540 236 C570 260 600 260 630 236" stroke="#B8D9E8" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <rect x="290" y="290" width="220" height="240" rx="22" fill="#FBFBF8" stroke="#C7C2B4" stroke-width="4"/>
+  <rect x="316" y="320" width="168" height="104" rx="10" fill="#22302A"/>
+  <text x="400" y="396" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#8FDDB9" text-anchor="middle">25°C</text>
+  <text x="330" y="342" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#6FBF99">FRÍO</text>
+  <circle cx="350" cy="470" r="22" fill="#E8E5DC" stroke="#C7C2B4" stroke-width="3"/>
+  <circle cx="450" cy="470" r="22" fill="#E8E5DC" stroke="#C7C2B4" stroke-width="3"/>
+  <path d="M340 470 H360" stroke="#5C665F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M440 470 H460 M450 460 V480" stroke="#5C665F" stroke-width="5" stroke-linecap="round"/>
+  <rect x="600" y="330" width="90" height="140" rx="12" fill="#FBFBF8" stroke="#C7C2B4" stroke-width="4"/>
+  <rect x="628" y="360" width="34" height="80" rx="6" fill="#EDEAE2" stroke="#C7C2B4" stroke-width="3"/>
+  <rect x="632" y="400" width="26" height="36" rx="4" fill="#D7D3C8"/>
+</svg>

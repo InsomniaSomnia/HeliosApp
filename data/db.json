@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "app": "HeliosApp",
+  "rotulo": "Datos de demostración",
+  "demo": true,
+  "version": 13,
+  "nota": "Empresas, equipo y facturas ficticias para el Hackathon Barranquilla No Se Apaga.",
+  "actualizadoEn": "2026-10-24T16:24:33.768Z"
+ },
+ "equipos": [
+  {
+   "id": "eq1",
+   "nombre": "Equipo Costa Fresca",
+   "codigo": "SOL-24",
+   "empresaId": "emp-m1"
+  }
+ ],
+ "usuarios": [
+  {
+   "id": "u-admin",
+   "nombre": "Administración Costa Fresca",
+   "rol": "admin",
+   "equipoId": "eq1",
+   "puntos": 0
+  },
+  {
+   "id": "u1",
+   "nombre": "Mafe",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 40
+  },
+  {
+   "id": "u2",
+   "nombre": "Toño",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 0
+  },
+  {
+   "id": "u3",
+   "nombre": "Yuli",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 10
+  },
+  {
+   "id": "u4",
+   "nombre": "El Profe",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 15
+  },
+  {
+   "id": "u5",
+   "nombre": "Caro",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 30
+  },
+  {
+   "id": "u6",
+   "nombre": "Luis",
+   "rol": "monitor",
+   "equipoId": "eq1",
+   "puntos": 0
+  },
+  {
+   "id": "u-mvmlzpky7b7033",
+   "nombre": "Ana",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 30,
+   "creadoEn": "2026-10-24T16:24:16.450Z",
+   "avatar": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCACAAIADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAsEAABAgMGBQUBAQEAAAAAAAABAAMCISISEyMxQZEEEVGhojIzUmHhFGNT/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECBAb/xAAhEQACAQQCAwEBAAAAAAAAAAAAASECEUFRIoESMWFxof/aAAwDAQACEQMRAD8A9ZcYhklxiGStt+8NfYJbfvDX2C85y2dd6t5J/PiGSXFZkrbfvDX2CW37Zr7BTlsXq3kg4esyQcPWZaqiN+2a+wQRv2zXr0Ct6ti9WyBisy1SHh6zLVURv2zXr0CQxv2zXr0CnLYTqiSQ8PUZapAxPJWGN+0a9egSCN/n6+wVvVsJ1RJG+HnkjbH0q3G/z9fYI3G/8+wR+WyUuqJI2x9JBw8slW43/n2CQRv8vX2CN1bFLqiSQMSySDh6TLRWCN/l6+wSCN+ya9OgTlsqdUSaPEYhwvL8S/xDheX4l4xeGrsUvGLw1dis2WjNlrI/oxDheX4l/WcLy/Fbxi8NXYpeMWzV2KWWhZayQP1nC8vxA/WcLX5fiBxi2auxQRsWzVr0KWWhZaEL9Zwtfl+JC/WcLX5fiocYtmrXoUhjYtmo59ClloJKIJC/UcLX5fiQP1e15fisLjFo1a9CpA4xz9XYpZaCSiA2/P2vL8Ub4j/Ly/FW3GOfq7FG3GPl2KNLQpSiCNv/AOXl+KwPy9ry/EbcY+XYpBGxy9R2KNLQpSiBA/L2vL8SB+k4Wny/EgcY5ersUgcYsmrToUstBJRBo8PiGSXGIZLkeHxDJLjEMk7HeTr/AD4hklxWZLl/PiGSfz1mSdjvJ1DFZkg4esy1XIMVmSBisy1TsdnUMVmWqQ8PWZarkGKzLVIWKzLVOwsSdYeHqMtUgYnkuUPD1GWqQcPPJOwsSdW+HnkjfD/S5NsTyRvh/pH+inEnVtj6SDh5ZLk2xLJIGJZI/wBFOJOsDEskgYpMtFyg4eWSQMUmWidhYktp68NZ2S09eGs7LV/iHC8kv8Q4XkrOizrJm09eGs7Jaetms7LV/iHC8kv6zheSToTrJkRPWzWdkET1s1nPotB+s4XkgfrOFr8knQnRkRPWzWc+iQxPWzWc+i0H6zha/JIX6zha/JJ0FeIMwxPWjWc+iQRPc/WdlqF+o4WvySB+fteSToK8QZbie5+s7I3E98zstNvz9ryRt/8Ay8kd9EpvEGW4nvmdkgie5es7LTb/APl5JA/L2vJJ0KbxBmCJ7l6zskET1k1nLotQPy9rySF+k4WnySdFV4gFxm8Mzsl4zeGZ2WiyLw5Jci8OSnEzen+mbxm8Mzsl4zbMzstXIvDklyLZyU4i9P8ATIcZtmZ2QOM2zM59FoMi2ckDItnLNXiL0kDjNszOfRSFxm2ZnPotBgWzlmkLItnLNTiE6YMwuM2jM59EgcZ55nZahZFo5ZpAyOeivEJ0wZbcZ55nZG3Gep2Wm2Rz0RtkfSPxFLpgy24zyzOyQOM8szstNsj6SBkctEfiKXTBmBxnlmdkhcZsmZy6LUDI5aJAyLJyyTiE6YOf8+IZJcYhkhL14aynN68NZVnZrlvI/nxDJLisyTm9eGspzevDWUnZeW8gMVmSDh6zLVAXrZrKAvWzWc0nZOWwGKzLVIWKzLVAXrZrOaQl62azmk7KvKJEPD1GWqQMTySEvWjWc0gL3P1lJ2ReUSG+HnkjfD/SNl7n6yjZe+ZR32KXVEhtiWSQMSyRsvcvWUgL3L1lHfYp8okQMSySBiky0SAvcvWUhL1k1nJJ2F5RJS/FeHDG6X8V4cMbql1m8OeyXrN4c9lLfCW+ZJfxXhwxul/FbOGN1b1m8OeyXrNs57Jb4LfMkD8Vs4Y3QPxWzhjPqqHGbZz2QOs2znn0S3wW+ED8Vs4Yz6pC/FbOGM+qodZtnPPokLrNs559Et8CXqCQvxWjhjPqkD8XP2xurC6zaOefRIHWeeuyW+BL1BG34uftjdG34v8AmN1W3WeeuyNus/eyNfBSvUEbfi/5jdIH4uXtjdVt1n72SB1nlrsjXwUr1BIH4uXtjdIH4rJwxl1VgdZ5a7JA4zZOeXRLfAl6g0Wobw1DdLqG8MxuuZYxDJP58QyTsd5Ol1DeGobpdQXhqG653GIZJ/PWZJ2O8nQNQ2zMboGobZmM+q5jh6zJAxWZap2OzoGobZmM+qQtQ2zMZ9VzHD1mWqQsVmWqdhWiTpC1DaNQz6pA1DaNQ3XOFioy1SDh55J2FiTo21Dz9Q3Ubah+Q3WG2J5I2x9I/wBFOJOjbUPLMbpA1DyzG65t8P8ASQMSyR/opxJ0gah5eobpC1DZMxl1XODh5ZJAxSZaJ2FaJP/Z"
+  },
+  {
+   "id": "u-mvmlzysi2ead4b",
+   "nombre": "Rita",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 0,
+   "creadoEn": "2026-10-24T16:24:28.385Z"
+  },
+  {
+   "id": "u-mvmlzzjrae162a",
+   "nombre": "Prueba 360",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 0,
+   "creadoEn": "2026-10-24T16:24:29.367Z"
+  },
+  {
+   "id": "u-mvmm01ar9dc63b",
+   "nombre": "Prueba 390",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 0,
+   "creadoEn": "2026-10-24T16:24:31.635Z"
+  },
+  {
+   "id": "u-mvmm02y036b78d",
+   "nombre": "Prueba 430",
+   "rol": "empleado",
+   "equipoId": "eq1",
+   "puntos": 0,
+   "creadoEn": "2026-10-24T16:24:33.768Z"
+  }
+ ],
+ "empresas": [
+  {
+   "id": "emp-p1",
+   "nombre": "Panadería El Trigal",
+   "tamano": "pequena",
+   "consumoKwh": 1840,
+   "metaKwh": 2100,
+   "puntosEquipo": 40
+  },
+  {
+   "id": "emp-p2",
+   "nombre": "Ferretería Las Flores",
+   "tamano": "pequena",
+   "consumoKwh": 2950,
+   "metaKwh": 3100,
+   "puntosEquipo": 30
+  },
+  {
+   "id": "emp-p3",
+   "nombre": "Papelería Arco Iris",
+   "tamano": "pequena",
+   "consumoKwh": 3420,
+   "metaKwh": 3000,
+   "puntosEquipo": 10
+  },
+  {
+   "id": "emp-m1",
+   "nombre": "Distribuidora Costa Fresca",
+   "tamano": "mediana",
+   "consumoKwh": 15300,
+   "metaKwh": 18000,
+   "equipoId": "eq1"
+  },
+  {
+   "id": "emp-m2",
+   "nombre": "Colegio Nuevo Horizonte",
+   "tamano": "mediana",
+   "consumoKwh": 12750,
+   "metaKwh": 15000,
+   "puntosEquipo": 60
+  },
+  {
+   "id": "emp-m3",
+   "nombre": "Clínica Santa Ana del Norte",
+   "tamano": "mediana",
+   "consumoKwh": 21100,
+   "metaKwh": 20000,
+   "puntosEquipo": 45
+  },
+  {
+   "id": "emp-m4",
+   "nombre": "Hotel Brisas del Río",
+   "tamano": "mediana",
+   "consumoKwh": 26400,
+   "metaKwh": 22000,
+   "puntosEquipo": 20
+  },
+  {
+   "id": "emp-g1",
+   "nombre": "Textiles del Atlántico",
+   "tamano": "grande",
+   "consumoKwh": 168000,
+   "metaKwh": 200000,
+   "puntosEquipo": 90
+  },
+  {
+   "id": "emp-g2",
+   "nombre": "Plásticos Barlovento",
+   "tamano": "grande",
+   "consumoKwh": 247500,
+   "metaKwh": 250000,
+   "puntosEquipo": 50
+  },
+  {
+   "id": "emp-g3",
+   "nombre": "Centro Logístico Malambo",
+   "tamano": "grande",
+   "consumoKwh": 352000,
+   "metaKwh": 310000,
+   "puntosEquipo": 35
+  },
+  {
+   "id": "emp-mvmlzs7dc17a1c",
+   "nombre": "Tienda La Brisa",
+   "tamano": "pequena",
+   "consumoKwh": 2200,
+   "metaKwh": 2000,
+   "puntosEquipo": 0,
+   "creadaEn": "2026-10-24T16:24:19.849Z",
+   "creadaPor": "u-mvmlzpky7b7033"
+  }
+ ],
+ "retos": [
+  {
+   "id": "r1",
+   "titulo": "Mantén el aire acondicionado entre 24 y 26 °C",
+   "puntos": 30,
+   "semanal": true,
+   "ayuda": "Foto del termostato o del control mostrando la temperatura.",
+   "imagen": "assets/muestras/termostato.svg"
+  },
+  {
+   "id": "r2",
+   "titulo": "Apaga luces y equipos al salir",
+   "puntos": 15,
+   "ayuda": "Foto del interruptor o del área apagada.",
+   "imagen": "assets/muestras/interruptor.svg"
+  },
+  {
+   "id": "r3",
+   "titulo": "Desconecta cargadores y equipos en espera",
+   "puntos": 10,
+   "ayuda": "Foto de la regleta o el tomacorriente libre.",
+   "imagen": "assets/muestras/regleta.svg"
+  }
+ ],
+ "evidencias": [
+  {
+   "id": "ev-mvmlzq829e5503",
+   "usuarioId": "u-mvmlzpky7b7033",
+   "equipoId": "eq1",
+   "retoId": "r1",
+   "puntos": 30,
+   "foto": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAHgAoADASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAUGAgMEAf/EAC8QAQACAQIEBAQFBQAAAAAAAAABAgMEEQUSITETMlFhBiJBcRRCgZGhI2KSwdH/xAAaAQEAAwEBAQAAAAAAAAAAAAAAAQIDBAUG/8QAHxEBAQEBAAIDAQEBAAAAAAAAAAECEQMSBCFBMXHw/9oADAMBAAIRAxEAPwCBGVqXpFZtS1YtG8TMbbl8WSkRN8dqxbtMxtu8Xr55iMq4slqTeuO01r3mI6QxAGc4ssY4yTjvFJ7W5Z2/dgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACVx2nUZtBbPPPNptM7/Wd+kOfHlyZ9Pq/Gta3SLdeu07uac9+XFETt4XlmO8dd2ebV5MtJrMUrFp3ty125p92fpf+/1HHVbJkw59FTDMxXlpMRH5pnv/AMcerrWmrzVp5YyWiPtuzxazLipWsRSeXyWtXea/ZzzMzO8zvMpzmykiRjPl8HLqNRaeXNSaUxx2n329IRzqy66+au18ODy8sTFe0ezlTicIALJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWngut/FaWKXnfJj6T7x9JSKncP1U6PV1yxvy9rR6wuFbVvWLVneto3ifWHn+fx+muz+Vjucr0BgqAAAAAAAAAATMREzM7RHdRV11VuTSZrd+XHaf4Up2fFn1WnjAHW0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFg+H9Zz450t56160+yvtmDNfBmplxztas7wp5Me+eI1Oxdhq02emp09M1O1o/ZteXZz6YAAAAAAAAAAOLjF+Thmb1mIj+VSWH4ky7afFiifNbef0V53/ABpzHW2P4AOhYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABL8A1vhZp02SflyT8vtKxqNWZraLVnaYneJW7hmrjWaSt588dL/dxfJ8fL7RnufrrAcrMAAAAAABq1OaNPpsma3ald/uSd+hXOO5vF4hasT0xxy/qjXt72ve17Tva07zPu8erjPrmR0ScgAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADu4RrPwmrjnnbHfpb293CI1manKWdXoRnA9Z+I03g3n+pijb7x9Em8vebm8rCzlAFUAAAACC+ItV0rpaT/df/SY1OemmwXzZPLWP3U7Pmtnz3y38153l0/G8fde1/F8T761gO5qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA36LU20mqpmr2jzR6wuOPJXLjrkpO9bRvEqOnvh7WbxOkvPbrTf+Yc3yfH2e0U3P1OAOFkAAAiON8R8Gs6bDbbJaPmmPywtjF3eRMnXBxvXxqc3g4rb4sc94+sosHp4zMzkbycAFgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZYsl8OWuTHO1qzvEsQF00eorqtNTNTpzR1j0luVrgOs8DUeBefkyz09pWV5nlx6a4w1OUBEcT4xXDzYdLMWyR0m30qrjF3eQk62cW4pGkrOLDMTmmP8VZta17Ta0zNpneZn6lrWvabWmZtM7zM/V49Hx+OYnI2zngA0SAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALRouK4b6GMmoyRW9OlvWZVcZ+TxzyT7Rc9SnEOMZNTE48G+PFPf1lFgtnEzORMnABYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/Z",
+   "nota": "",
+   "tomadaEn": "2026-10-24T16:24:17.225Z",
+   "recibidoEn": "2026-10-24T16:24:17.282Z",
+   "reportes": [],
+   "estado": "valida"
+  },
+  {
+   "id": "ev1",
+   "usuarioId": "u1",
+   "equipoId": "eq1",
+   "retoId": "r1",
+   "puntos": 30,
+   "foto": "assets/muestras/termostato.svg",
+   "nota": "Recepción en 25 °C",
+   "tomadaEn": "2026-10-24T09:12:00-05:00",
+   "recibidoEn": "2026-10-24T09:13:00-05:00",
+   "reportes": [],
+   "estado": "valida"
+  },
+  {
+   "id": "ev2",
+   "usuarioId": "u2",
+   "equipoId": "eq1",
+   "retoId": "r2",
+   "puntos": 15,
+   "foto": "assets/muestras/interruptor.svg",
+   "nota": "Oficina apagada",
+   "tomadaEn": "2026-10-24T06:58:00-05:00",
+   "recibidoEn": "2026-10-24T09:40:00-05:00",
+   "reportes": [
+    {
+     "usuarioId": "u3",
+     "motivo": "hora_sospechosa",
+     "en": "2026-10-24T09:45:00-05:00"
+    },
+    {
+     "usuarioId": "u5",
+     "motivo": "foto_no_corresponde",
+     "en": "2026-10-24T09:51:00-05:00"
+    }
+   ],
+   "estado": "en_revision"
+  },
+  {
+   "id": "ev3",
+   "usuarioId": "u3",
+   "equipoId": "eq1",
+   "retoId": "r3",
+   "puntos": 10,
+   "foto": "assets/muestras/regleta.svg",
+   "nota": "Cargadores del área de ventas",
+   "tomadaEn": "2026-10-23T17:40:00-05:00",
+   "recibidoEn": "2026-10-23T17:41:00-05:00",
+   "reportes": [],
+   "estado": "valida"
+  },
+  {
+   "id": "ev4",
+   "usuarioId": "u4",
+   "equipoId": "eq1",
+   "retoId": "r2",
+   "puntos": 15,
+   "foto": "assets/muestras/interruptor.svg",
+   "nota": "Bodega apagada al salir a desayunar",
+   "tomadaEn": "2026-10-24T09:31:00-05:00",
+   "recibidoEn": "2026-10-24T09:31:00-05:00",
+   "reportes": [
+    {
+     "usuarioId": "u1",
+     "motivo": "otro",
+     "en": "2026-10-24T09:35:00-05:00"
+    }
+   ],
+   "estado": "valida"
+  },
+  {
+   "id": "ev5",
+   "usuarioId": "u5",
+   "equipoId": "eq1",
+   "retoId": "r1",
+   "puntos": 30,
+   "foto": "assets/muestras/termostato.svg",
+   "nota": "Termostato de la bodega en 25 °C",
+   "tomadaEn": "2026-10-24T08:52:00-05:00",
+   "recibidoEn": "2026-10-24T08:52:00-05:00",
+   "reportes": [],
+   "estado": "valida"
+  },
+  {
+   "id": "ev6",
+   "usuarioId": "u1",
+   "equipoId": "eq1",
+   "retoId": "r3",
+   "puntos": 10,
+   "foto": "assets/muestras/regleta.svg",
+   "nota": "",
+   "tomadaEn": "2026-10-23T14:15:00-05:00",
+   "recibidoEn": "2026-10-23T14:15:00-05:00",
+   "reportes": [],
+   "estado": "valida"
+  }
+ ],
+ "monitorActual": {
+  "usuarioId": "u6",
+  "desde": "2026-10-24T16:24:26.481Z",
+  "asignadoPor": "u-admin"
+ },
+ "historialMonitores": [
+  {
+   "usuarioId": "u6",
+   "nombre": "Luis",
+   "desde": "2026-10-24T16:24:26.481Z",
+   "hasta": null,
+   "asignadoPor": "u-admin"
+  }
+ ],
+ "sorteoPendiente": null,
+ "estadisticas": {
+  "totalEmpresas": 11,
+  "porZona": {
+   "ahorro": 4,
+   "zona_segura": 4,
+   "recargo": 3
+  },
+  "ahorroPromedio": 0.0011,
+  "evidenciasPorEstado": {
+   "valida": 6,
+   "en_revision": 1,
+   "rechazada": 0
+  },
+  "puntosPorEquipo": {
+   "eq1": 125
+  },
+  "actualizadoEn": "2026-10-24T16:24:33.768Z"
+ }
+}

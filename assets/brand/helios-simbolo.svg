@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Helios">
+  <rect width="64" height="64" rx="14" fill="#4A6E14"/>
+  <circle cx="30" cy="34" r="14" fill="#EBC925"/>
+  <path d="M48 6 L51 15 L60 18 L51 21 L48 30 L45 21 L36 18 L45 15 Z" fill="#9FD1E0"/>
+</svg>

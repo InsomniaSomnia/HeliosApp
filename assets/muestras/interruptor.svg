@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDE3E6"/>
+      <stop offset="1" stop-color="#C7CFD3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#w2)"/>
+  <rect x="40" y="0" width="300" height="600" fill="#B9C2C7"/>
+  <rect x="60" y="40" width="260" height="560" rx="6" fill="#8E7A62"/>
+  <circle cx="290" cy="330" r="12" fill="#D9C9A6"/>
+  <rect x="440" y="180" width="200" height="280" rx="18" fill="#F6F6F2" stroke="#BFC4C2" stroke-width="5"/>
+  <rect x="490" y="220" width="100" height="200" rx="10" fill="#ECECE6" stroke="#BFC4C2" stroke-width="4"/>
+  <rect x="500" y="320" width="80" height="92" rx="8" fill="#DADAD2"/>
+  <text x="540" y="252" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#9AA09D" text-anchor="middle">O</text>
+  <rect x="470" y="490" width="140" height="90" rx="4" fill="#F2D06B" transform="rotate(-4 540 535)"/>
+  <text x="540" y="528" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#5A4A12" text-anchor="middle" transform="rotate(-4 540 535)">Último en</text>
+  <text x="540" y="552" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#5A4A12" text-anchor="middle" transform="rotate(-4 540 535)">salir, apaga</text>
+</svg>

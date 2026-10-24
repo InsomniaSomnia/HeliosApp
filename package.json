@@ -1,0 +1,13 @@
+{
+  "name": "helios-app",
+  "version": "1.0.0",
+  "description": "HeliosApp: la meta de consumo de la factura convertida en un juego de equipo. Hackathon Barranquilla No Se Apaga.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "reiniciar": "node server.js --reiniciar",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
