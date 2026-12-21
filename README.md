@@ -71,8 +71,6 @@ Helios es el sol: energía que se mide y se cuida en equipo. Paleta: Sol `#EBC92
 
 - Jaime — interfaz y marca
 - Jorman — servidor y datos
-- [Integrante 4] — lógica, pruebas y pitch
-- [Datasets] — datos de muestra y README
 
 Licencia [MIT](LICENSE).
 
